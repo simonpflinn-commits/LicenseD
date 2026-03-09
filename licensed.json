@@ -1,0 +1,137 @@
+[
+  {
+    "license": "PEFC-001",
+    "name": "ForestCo Ltd",
+    "address": "14 Timber Street, Glasgow, UK",
+    "country": "UK",
+    "status": "Valid",
+    "issue_date": "2025-11-01",
+    "expiry_date": "2026-11-01"
+  },
+  {
+    "license": "PEFC-002",
+    "name": "Alpine Timber AG",
+    "address": "Bahnhofstrasse 22, Zurich, Switzerland",
+    "country": "Switzerland",
+    "status": "Valid",
+    "issue_date": "2025-10-12",
+    "expiry_date": "2026-10-12"
+  },
+  {
+    "license": "PEFC-003",
+    "name": "Nordic Wood Group",
+    "address": "Skogveien 18, Oslo, Norway",
+    "country": "Norway",
+    "status": "Valid",
+    "issue_date": "2024-05-12",
+    "expiry_date": "2027-05-12"
+  },
+  {
+    "license": "PEFC-004",
+    "name": "Baltic Timber OU",
+    "address": "Tartu Road 12, Tallinn, Estonia",
+    "country": "Estonia",
+    "status": "Suspended",
+    "issue_date": "2025-02-01",
+    "expiry_date": "2026-02-01"
+  },
+  {
+    "license": "PEFC-005",
+    "name": "Danube Forest Products",
+    "address": "Ringstrasse 45, Vienna, Austria",
+    "country": "Austria",
+    "status": "Valid",
+    "issue_date": "2023-09-10",
+    "expiry_date": "2026-09-10"
+  },
+  {
+    "license": "PEFC-006",
+    "name": "Maple Ridge Forestry",
+    "address": "220 Cedar Lane, Vancouver, Canada",
+    "country": "Canada",
+    "status": "Valid",
+    "issue_date": "2025-01-15",
+    "expiry_date": "2028-01-15"
+  },
+  {
+    "license": "PEFC-007",
+    "name": "GreenWood Processing Ltd",
+    "address": "8 Riverbank Way, Leeds, UK",
+    "country": "UK",
+    "status": "Expired",
+    "issue_date": "2021-04-21",
+    "expiry_date": "2024-04-21"
+  },
+  {
+    "license": "PEFC-008",
+    "name": "Scandic Lumber AB",
+    "address": "Birch Avenue 3, Stockholm, Sweden",
+    "country": "Sweden",
+    "status": "Valid",
+    "issue_date": "2024-11-02",
+    "expiry_date": "2027-11-02"
+  },
+  {
+    "license": "PEFC-009",
+    "name": "Pyrenees Wood Cooperative",
+    "address": "12 Rue du Bois, Toulouse, France",
+    "country": "France",
+    "status": "Valid",
+    "issue_date": "2025-03-10",
+    "expiry_date": "2028-03-10"
+  },
+  {
+    "license": "PEFC-010",
+    "name": "Mediterranean Timber SL",
+    "address": "Calle Roble 45, Valencia, Spain",
+    "country": "Spain",
+    "status": "Suspended",
+    "issue_date": "2024-08-17",
+    "expiry_date": "2027-08-17"
+  },
+  {
+    "license": "PEFC-011",
+    "name": "Bavarian Forest Mills",
+    "address": "Holzstrasse 6, Munich, Germany",
+    "country": "Germany",
+    "status": "Valid",
+    "issue_date": "2025-06-20",
+    "expiry_date": "2028-06-20"
+  },
+  {
+    "license": "PEFC-012",
+    "name": "Highland Timber Cooperative",
+    "address": "7 Glen Road, Inverness, UK",
+    "country": "UK",
+    "status": "Valid",
+    "issue_date": "2024-02-10",
+    "expiry_date": "2027-02-10"
+  },
+  {
+    "license": "PEFC-013",
+    "name": "Adriatic Wood Export",
+    "address": "Marina Street 15, Split, Croatia",
+    "country": "Croatia",
+    "status": "Valid",
+    "issue_date": "2025-05-05",
+    "expiry_date": "2028-05-05"
+  },
+  {
+    "license": "PEFC-014",
+    "name": "Carpathian Timber SA",
+    "address": "Strada Padurii 11, Brasov, Romania",
+    "country": "Romania",
+    "status": "Expired",
+    "issue_date": "2020-07-01",
+    "expiry_date": "2023-07-01"
+  },
+  {
+    "license": "PEFC-015",
+    "name": "Pacific Forestry Holdings",
+    "address": "88 Redwood Drive, Seattle, USA",
+    "country": "USA",
+    "status": "Valid",
+    "issue_date": "2025-09-01",
+    "expiry_date": "2028-09-01"
+  }
+]

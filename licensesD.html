@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Temporary License Search</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.5;
+    }
+    h1 {
+      margin-bottom: 10px;
+    }
+    .search-box {
+      display: grid;
+      gap: 10px;
+      margin: 20px 0;
+    }
+    input, button {
+      padding: 10px;
+      font-size: 16px;
+    }
+    button {
+      cursor: pointer;
+    }
+    .result {
+      border: 1px solid #ccc;
+      padding: 15px;
+      margin-top: 15px;
+      border-radius: 6px;
+    }
+    .muted {
+      color: #666;
+    }
+  </style>
+</head>
+<body>
+  <h1>Temporary License Search</h1>
+  <p class="muted">Search by license number or entity name.</p>
+
+  <div class="search-box">
+    <input type="text" id="licenseSearch" placeholder="Enter license number">
+    <input type="text" id="nameSearch" placeholder="Enter entity name">
+    <button onclick="searchRecords()">Search</button>
+  </div>
+
+  <div id="results"></div>
+
+  <script>
+    let records = [];
+
+    fetch("licenses.json")
+      .then(response => response.json())
+      .then(data => {
+        records = data;
+      })
+      .catch(error => {
+        document.getElementById("results").innerHTML =
+          "<p>Could not load data.</p>";
+        console.error(error);
+      });
+
+    function searchRecords() {
+      const licenseValue = document.getElementById("licenseSearch").value.trim().toLowerCase();
+      const nameValue = document.getElementById("nameSearch").value.trim().toLowerCase();
+      const resultsDiv = document.getElementById("results");
+
+      const filtered = records.filter(item => {
+        const licenseMatch = licenseValue && item.license?.toLowerCase().includes(licenseValue);
+        const nameMatch = nameValue && item.name?.toLowerCase().includes(nameValue);
+        return licenseMatch || nameMatch;
+      });
+
+      if (!licenseValue && !nameValue) {
+        resultsDiv.innerHTML = "<p>Please enter a license number or entity name.</p>";
+        return;
+      }
+
+      if (filtered.length === 0) {
+        resultsDiv.innerHTML = "<p>No matching records found.</p>";
+        return;
+      }
+
+      resultsDiv.innerHTML = filtered.map(item => `
+        <div class="result">
+          <strong>${item.name ?? ""}</strong><br>
+          License: ${item.license ?? ""}<br>
+          Country: ${item.country ?? ""}<br>
+          Status: ${item.status ?? ""}<br>
+          Issue date: ${item.issue_date ?? ""}<br>
+          Expiry date: ${item.expiry_date ?? ""}
+        </div>
+      `).join("");
+    }
+  </script>
+</body>
+</html>
